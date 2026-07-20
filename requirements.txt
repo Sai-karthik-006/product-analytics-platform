@@ -1,0 +1,22 @@
+# =============================================================================
+# Product Analytics Dashboard - Python Dependencies
+# =============================================================================
+# Install: pip install -r requirements.txt
+# Python: 3.12+
+# =============================================================================
+
+# Core Data Processing
+pandas==2.2.3
+numpy==2.1.3
+
+# Synthetic Data Generation
+faker==30.8.2
+
+# PostgreSQL Adapter (optional - for direct DB connection)
+psycopg2-binary==2.9.10
+
+# Development & Testing
+pytest==8.3.4
+black==24.10.0
+flake8==7.1.1
+mypy==1.13.0

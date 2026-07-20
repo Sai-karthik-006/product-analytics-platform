@@ -1,0 +1,10 @@
+# Product Analytics Platform - Dependencies
+# Install: pip install -r streamlit_app/requirements.txt
+# Run:     py -m streamlit run streamlit_app/app.py
+
+streamlit>=1.45.0
+plotly>=6.0.0
+pandas>=2.2.0
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+python-dotenv>=1.0.0
